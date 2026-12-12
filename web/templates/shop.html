@@ -478,9 +478,10 @@
       }).join("");
     }
 
-    function priceLine(label, value) {
+    function priceLine(label, value, tone) {
       if (value === null || value === undefined) return "";
-      return '<p class="shop-card-meta">' + label + " " + value + cakeIcon() + "</p>";
+      var toneClass = tone === "sell" ? " is-sell-price" : tone === "buy" ? " is-buy-price" : "";
+      return '<p class="shop-card-meta' + toneClass + '">' + label + " " + value + cakeIcon() + "</p>";
     }
 
     function ownedLine(product) {
@@ -525,8 +526,8 @@
                 '<span class="shop-product-desc">' + escapeHtml(productDescription(product)) + "</span>" +
               "</span>" +
               '<span class="shop-product-right">' +
-                priceLine("最低售價", product.lowest_sell_price) +
-                priceLine("最高求購", product.highest_buy_price) +
+                priceLine("最低售價", product.lowest_sell_price, "sell") +
+                priceLine("最高求購", product.highest_buy_price, "buy") +
                 stats +
               "</span>" +
             "</button>"
@@ -540,8 +541,8 @@
               stats +
             "</span>" +
             '<span class="shop-product-right">' +
-              priceLine("最低售價", product.lowest_sell_price) +
-              priceLine("最高求購", product.highest_buy_price) +
+              priceLine("最低售價", product.lowest_sell_price, "sell") +
+              priceLine("最高求購", product.highest_buy_price, "buy") +
             "</span>" +
           "</button>"
         );

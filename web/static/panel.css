@@ -1004,6 +1004,16 @@ a {
   line-height: 1.5;
 }
 
+.shop-card-meta.is-sell-price {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.shop-card-meta.is-buy-price {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .shop-card-stats {
   margin: 6px 0 0;
   color: var(--text-muted);

@@ -68,7 +68,7 @@ class MiningGame(commands.Cog):
         self.skill_pickaxe_discard_confirm_skill_count = 3
         self.skill_pickaxe_discard_confirm_delay = 3
         self.mine_limit_restore_proc_chance = 0.5
-        self.mining_verify_interval = 20
+        self.mining_verify_interval = 50
         self.mining_verify_timeout = 300
         # 各技能礦鎬可取得的技能池（命運卷軸增減技能用）
         self.skill_pickaxe_skill_pools = {
